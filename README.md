@@ -4,9 +4,9 @@
 [![Rank](https://make.fun/badge/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192/Luis-00004/alarm5am-20261215/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192)
 [![Reward](https://make.fun/badge/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192/Luis-00004/alarm5am-20261215/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192)
 
-> Final notice: per our 5:00 A.M. agreement, your consciousness is past due. Please remit immediately to avoid escalation to your mother.
+> We can offer an installment plan: left eye now, right eye shortly, full consciousness in ten minutes. Interest is charged in sunlight.
 
-The alarm clock acts as an impeccably polite debt collector, treating wakefulness as a payment that is past due under a formal agreement. The courtesy of the collections language collides with the threat of escalation to your mother — the one authority no sleeper wants involved.
+The alarm clock acts as an impeccably polite debt collector, treating wakefulness as a balance that can be settled in installments: left eye now, right eye shortly, full consciousness in ten minutes. The courtesy of the collections language collides with the cost of delay — interest charged in sunlight.
 
 ## Run
 
