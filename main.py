@@ -1,13 +1,14 @@
 """5:00 A.M. alarm as a polite debt collector.
 
 The gag is corporate courtesy applied to sleep: the alarm never shouts,
-it simply serves a formal past-due notice on your consciousness and
-threatens the one escalation nobody can ignore — telling your mother.
+it simply offers an installment plan on consciousness — left eye now,
+right eye shortly, full consciousness in ten minutes — with interest
+charged in sunlight.
 """
 
 import os
 
-ENTRY = "Final notice: per our 5:00 A.M. agreement, your consciousness is past due. Please remit immediately to avoid escalation to your mother."
+ENTRY = "We can offer an installment plan: left eye now, right eye shortly, full consciousness in ten minutes. Interest is charged in sunlight."
 
 
 def main() -> None:
